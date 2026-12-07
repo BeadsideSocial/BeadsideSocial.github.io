@@ -489,3 +489,31 @@ input[aria-invalid="true"] { border-color: #b3261e; }
   .shop-buy { padding: 10px 14px; font-size: 0.875rem; }
   .shop-badge { font-size: 0.625rem; padding: 4px 8px; top: 8px; left: 8px; }
 }
+
+/* Holiday season section */
+.holiday { border-top: 1px solid var(--line); }
+.hol-cards { grid-template-columns: repeat(3, 1fr); }
+.hol-card { position: relative; background: linear-gradient(160deg, var(--teal-deep), var(--teal)); }
+.hol-card.hol-gift { background: var(--aqua-pale); color: var(--ink); border: 1.5px dashed var(--teal); }
+.hol-gift .onloc-price { color: var(--ink-soft); }
+.hol-gift .onloc-price .amt { color: var(--teal-deep); }
+.hol-gift .pkg-facts li { color: var(--ink-soft); }
+.hol-gift .btn { background: var(--teal); border-color: var(--teal); color: var(--pearl); }
+.hol-gift .btn:hover { background: var(--teal-deep); border-color: var(--teal-deep); }
+.hol-badge { align-self: flex-start; margin: 0 0 12px; background: var(--aqua); color: var(--teal-deep); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; padding: 4px 12px; border-radius: 999px; }
+.hol-card .onloc-price s { opacity: .7; margin-left: 6px; }
+.hol-card .pkg-facts { flex: 1; }
+.onloc-card .pkg-facts a { color: var(--pearl); }
+@media (max-width: 960px) { .hol-cards { grid-template-columns: 1fr; } }
+
+/* Craft price levels */
+.levels { margin: clamp(24px, 4vw, 40px) 0 clamp(28px, 4vw, 44px); background: var(--aqua-pale); border-radius: 24px; padding: clamp(24px, 4vw, 40px); }
+.levels h3 { color: var(--teal-deep); font-size: 1.375rem; font-weight: 500; margin: 0 0 0.5rem; }
+.levels-intro { color: var(--ink-soft); margin: 0 0 1.25rem; max-width: 44em; }
+.levels-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.levels-list li { background: var(--pearl); border-radius: 16px; padding: 18px; border: 1.5px solid var(--line); }
+.levels-list p { margin: 0; color: var(--ink-soft); font-size: 0.9375rem; }
+.levels-list .lvl-name { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+.levels-list .lvl-price { font-size: 1.25rem; color: var(--ink); margin: 4px 0 8px; }
+@media (max-width: 900px) { .levels-list { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .levels-list { grid-template-columns: 1fr; } }
