@@ -482,3 +482,10 @@ input[aria-invalid="true"] { border-color: #b3261e; }
 .shop-empty { margin-top: 1.5rem; border: 1.5px dashed var(--silver); border-radius: 22px; padding: clamp(20px, 3vw, 32px); color: var(--ink-soft); }
 .shop-empty a, .shop-note a { color: var(--teal-deep); }
 .shop-note { margin-top: 2rem; font-size: 0.9375rem; color: var(--ink-soft); }
+@media (max-width: 600px) {
+  .shop-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .shop-card h3 { font-size: 0.9375rem; }
+  .shop-desc { display: none; }
+  .shop-buy { padding: 10px 14px; font-size: 0.875rem; }
+  .shop-badge { font-size: 0.625rem; padding: 4px 8px; top: 8px; left: 8px; }
+}
