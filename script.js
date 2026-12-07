@@ -44,7 +44,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
       "",
       form.notes.value.trim(),
     ];
-    const kind = form.package.value.startsWith("Open creative") ? "Seat request" : form.package.value === "Holiday gift card" ? "Gift card request" : "Party request";
+    const kind = form.package.value.startsWith("Open creative") ? "Seat request" : "Party request";
     const subject = `${kind}: ${form.occasion.value}${form.date.value ? " on " + form.date.value : ""}`;
     window.location.href = `mailto:${BOOKING_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\n"))}`;
   });
