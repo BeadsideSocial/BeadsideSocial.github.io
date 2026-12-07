@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2026-11-22f">
+  <link rel="stylesheet" href="styles.css?v=2026-12-06">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -51,6 +51,7 @@
         <li><a href="#occasions">Occasions</a></li>
         <li><a href="#materials">Materials</a></li>
         <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#shop">Shop</a></li>
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#faq">FAQ</a></li>
@@ -442,6 +443,23 @@
       </dialog>
     </section>
 
+    <section class="shop" id="shop" aria-labelledby="shop-title">
+      <div class="shop-intro">
+        <p class="shop-kicker">The Beadside Shop</p>
+        <h2 id="shop-title">Take a little sparkle home</h2>
+        <p>Pieces made in our studio, work by local Palm Beach County artists, and a few beautiful finds we've handpicked for you. New pieces arrive often, so check back.</p>
+      </div>
+      <div class="shop-tabs" role="tablist" aria-label="Shop categories">
+        <button class="shop-tab" type="button" role="tab" data-cat="all" aria-selected="true">All</button>
+        <button class="shop-tab" type="button" role="tab" data-cat="studio" aria-selected="false">Made in our studio</button>
+        <button class="shop-tab" type="button" role="tab" data-cat="artist" aria-selected="false">Local artists</button>
+        <button class="shop-tab" type="button" role="tab" data-cat="finds" aria-selected="false">Handpicked finds</button>
+      </div>
+      <ul class="shop-grid" id="shop-grid" aria-live="polite"></ul>
+      <p class="shop-empty" id="shop-empty" hidden></p>
+      <p class="shop-note">Questions about a piece, pickup or shipping? <a href="mailto:Beadsidesocial@gmail.com?subject=Shop%20question">Email us</a>.</p>
+    </section>
+
     <section class="reviews" id="reviews" aria-labelledby="rev-title">
       <h2 id="rev-title">What our guests say</h2>
       <!-- To add a review, copy this into the reviews-grid below and remove the "reviews-soon" panel:
@@ -750,6 +768,7 @@
     <p class="small">&copy; <span id="year"></span> Silesc Group LLC</p>
   </footer>
 
+  <script src="shop.js?v=2026-12-06" defer></script>
   <script src="script.js?v=2026-11-22e"></script>
 </body>
 </html>
