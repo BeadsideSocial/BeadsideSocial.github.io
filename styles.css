@@ -532,3 +532,17 @@ input[aria-invalid="true"] { border-color: #b3261e; }
   .photo-strip { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
   .photo-strip > li { scroll-snap-align: start; }
 }
+
+/* Festive holiday frame on the hero photo (beaded garland + holly) */
+.hero-photo.festive-frame { position: relative; padding: 16px; border-radius: 40px;
+  background:
+    radial-gradient(circle at 50% 50%, #fff 0 4.5px, #e9e4da 5.5px, transparent 6.5px) 0 0 / 22px 22px,
+    radial-gradient(circle at 50% 50%, #d1323a 0 4px, #9e1c23 5px, transparent 6px) 11px 11px / 44px 44px,
+    radial-gradient(circle at 50% 50%, #f3d27a 0 3.5px, #c89b3c 4.5px, transparent 5.5px) 33px 33px / 44px 44px,
+    linear-gradient(135deg, #1f5a45, #2f6b4f 50%, #1f5a45);
+  box-shadow: 0 14px 34px rgba(21,95,102,.18), inset 0 0 0 2px rgba(243,210,122,.55); }
+.hero-photo.festive-frame img { border-radius: 26px; box-shadow: 0 0 0 3px #f3d27a, 0 0 0 6px #fff; object-position: center 45%; }
+.hero-photo .holly { position: absolute; width: 92px; height: auto; pointer-events: none; filter: drop-shadow(0 3px 4px rgba(0,0,0,.25)); }
+.hero-photo .holly-tl { top: -18px; left: -20px; transform: rotate(-28deg); }
+.hero-photo .holly-br { bottom: -18px; right: -20px; transform: rotate(152deg); }
+@media (max-width: 760px) { .hero-photo.festive-frame { padding: 12px; border-radius: 34px; } .hero-photo .holly { width: 70px; } .hero-photo .holly-tl { left: -8px; } .hero-photo .holly-br { right: -8px; } }
