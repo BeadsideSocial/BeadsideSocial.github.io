@@ -517,3 +517,18 @@ input[aria-invalid="true"] { border-color: #b3261e; }
 .levels-list .lvl-price { font-size: 1.25rem; color: var(--ink); margin: 4px 0 8px; }
 @media (max-width: 900px) { .levels-list { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .levels-list { grid-template-columns: 1fr; } }
+
+/* Guest creation photo strips (holiday + crafts sections) */
+.photo-strip-wrap { margin-top: clamp(28px, 4vw, 44px); }
+.ps-title { font-size: 1.375rem; font-weight: 500; color: var(--teal-deep); margin: 0 0 1rem; }
+.photo-strip { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 2vw, 24px); }
+.ps-card { margin: 0; height: 100%; display: flex; flex-direction: column; background: var(--aqua-pale); border-radius: 20px; overflow: hidden; }
+.ps-card .g-item { border-radius: 0; }
+.ps-card figcaption { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px 18px; }
+.ps-tag { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+.ps-card strong { font-size: 1.125rem; font-weight: 500; color: var(--ink); }
+.ps-card a { margin-top: 6px; color: var(--teal-deep); font-weight: 600; text-underline-offset: 4px; }
+@media (max-width: 760px) {
+  .photo-strip { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .photo-strip > li { scroll-snap-align: start; }
+}
